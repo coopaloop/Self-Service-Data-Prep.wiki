@@ -1,0 +1,1 @@
+Self-service data preparation tools allow business users to blend data from various sources themselves, sometimes just by a few clicks or drag-and-drop gestures in the user interface.
